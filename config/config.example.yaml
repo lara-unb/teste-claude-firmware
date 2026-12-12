@@ -1,3 +1,0 @@
-porta: COM3
-taxa_hz: 100
-topico: /imu/orientacao

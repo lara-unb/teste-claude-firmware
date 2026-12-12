@@ -4,14 +4,16 @@ Firmware para ESP32 que realiza a leitura de um sensor analógico conectado ao p
 
 | | |
 |---|---|
-| **Contexto no LARA** | [PREENCHER: projeto, linha de pesquisa ou disciplina a que pertence] |
-| **Responsável** | [PREENCHER: nome e contato de quem responde pelo repositório] |
-| **Situação** | [PREENCHER: ativo, concluído ou arquivado] |
+| **Contexto no LARA** | Projeto EMA, bancada de sensores |
+| **Responsável** | Equipe de teste do LARA, pelas issues deste repositório |
+| **Situação** | ativo |
 | **Trabalho relacionado** | nenhum |
 
 ## Equipe
 
-[PREENCHER: os membros do projeto numa tabela com nome, papel e um link clicável para o GitHub ou o Lattes de cada um.]
+| Nome | Papel | Perfil |
+|---|---|---|
+| Equipe de teste do LARA | desenvolvimento | [lara-unb](https://github.com/lara-unb) |
 
 ## Como instalar
 
@@ -27,8 +29,8 @@ O projeto pode ser utilizado em Windows e Linux.
 Após instalar o PlatformIO, clone o repositório e abra a pasta do projeto:
 
 ```bash
-git clone [PREENCHER: URL do repositório]
-cd [PREENCHER: nome da pasta do projeto]
+git clone https://github.com/lara-unb/teste-claude-firmware
+cd teste-claude-firmware
 ```
 
 Compile o firmware pelo PlatformIO ou execute:
